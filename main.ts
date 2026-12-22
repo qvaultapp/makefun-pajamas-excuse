@@ -1,4 +1,4 @@
-// Pajamas all day: one line, nothing else.
+// Pajamas all day: one line, nothing else. Revised guard below.
 const fs = require('fs');
 const path = require('path');
 const sentence = "I'm not wearing pajamas all day — I dressed for the job I want, and the job I want is a nap with benefits.";
