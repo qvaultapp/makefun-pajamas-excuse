@@ -5,6 +5,7 @@ const sentence = "I'm not wearing pajamas all day — I dressed for the job I wa
 function writeSentence(text) {
   if (!text || text !== text.trim()) throw new Error('sentence must be non-empty with no stray padding');
   if (text.length > 200) throw new Error('sentence over 200 characters');
+  if (text.includes('\n') || text.includes('\r')) throw new Error('sentence must be one line');
   const dir = process.env.OUTPUT_DIR || '/output';
   try {
     fs.mkdirSync(dir, { recursive: true });
